@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drape9 Studio (@d9) — AI Commercial Video & Virtual Try-On for DTC Fashion</title>
+  <meta name="description" content="Turn static catalog photos into studio-grade 9:16 video ads and virtual try-on creatives in 48 hours. Built for US & European DTC women's fashion and beauty brands." />
+  
+  <!-- Google Fonts: Cormorant Garamond & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#09090B',
+            surface: '#111114',
+            gold: '#D4AF37',
+            ivory: '#F4F4F5',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #09090B;
+      color: #F4F4F5;
+      font-family: 'Inter', sans-serif;
+    }
+    .gold-border {
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .gold-border-hover:hover {
+      border-color: rgba(212, 175, 55, 0.7);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-obsidian/85 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-full border border-gold/60 flex items-center justify-center font-serif text-lg font-semibold text-gold tracking-tight">d9</span>
+        <span class="font-serif text-2xl tracking-wide text-ivory">Drape9 <span class="text-gold italic">Studio</span></span>
+      </a>
+      
+      <nav class="hidden md:flex items-center gap-8 text-sm text-ivory/70">
+        <a href="#work" class="hover:text-gold transition">Portfolio</a>
+        <a href="#process" class="hover:text-gold transition">How It Works</a>
+        <a href="#pricing" class="hover:text-gold transition">Pricing</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://cal.com/YOUR_CAL_LINK" target="_blank" rel="noopener"
+           class="px-5 py-2.5 text-xs uppercase tracking-widest font-medium bg-gold text-obsidian rounded-full hover:bg-gold/90 transition">
+          Book 15-Min Call
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="pt-36 pb-20 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="text-xs uppercase tracking-[0.25em] text-gold mb-5">
+        US &amp; EU DTC Women’s Fashion &amp; Beauty
+      </p>
+      <h1 class="font-serif text-5xl md:text-7xl font-medium leading-[1.08] tracking-tight text-ivory mb-6">
+        Turn Static Catalog Photos Into <span class="italic text-gold">Studio-Grade 9:16 Video Ads</span>
+      </h1>
+      <p class="text-base md:text-lg text-ivory/70 max-w-2xl mx-auto leading-relaxed mb-10">
+        We transform existing product photos into high-converting virtual try-on clips and Meta/TikTok ad creatives in 48 hours—no studio booking, models, or reshoots required.
+      </p>
+      
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="https://tally.so/r/YOUR_TALLY_LINK" target="_blank" rel="noopener"
+           class="w-full sm:w-auto px-8 py-4 text-xs uppercase tracking-widest font-semibold bg-gold text-obsidian rounded-full hover:bg-gold/90 transition">
+          Request Free 8s Sample
+        </a>
+        <a href="#work"
+           class="w-full sm:w-auto px-8 py-4 text-xs uppercase tracking-widest font-medium text-ivory border border-white/20 rounded-full hover:border-gold hover:text-gold transition">
+          Watch 9:16 Demos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / 3 Vertical Videos Section -->
+  <section id="work" class="py-20 px-6 border-t border-white/5">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <p class="text-xs uppercase tracking-[0.25em] text-gold mb-2">Selected 9:16 Deliverables</p>
+          <h2 class="font-serif text-4xl md:text-5xl text-ivory">From Static Photo to Paid Social</h2>
+        </div>
+        <p class="text-sm text-ivory/60 max-w-md">
+          1080×1920 vertical format, locked editorial framing, consistent model identity, and clean frames ready for Meta Ads &amp; TikTok.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Video 1: Virtual Try-On -->
+        <div class="bg-surface rounded-2xl p-4 gold-border gold-border-hover transition">
+          <div class="relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-black mb-4">
+            <video class="w-full h-full object-cover" autoplay muted loop playsinline preload="metadata">
+              <source src="videos/try-on-demo.mp4" type="video/mp4" />
+            </video>
+            <span class="absolute top-3 left-3 px-3 py-1 text-[10px] uppercase tracking-widest bg-obsidian/80 text-gold border border-gold/40 rounded-full backdrop-blur-sm">
+              01 · Virtual Try-On
+            </span>
+          </div>
+          <h3 class="font-serif text-2xl text-ivory mb-1">Catalog-to-Model Try-On</h3>
+          <p class="text-xs text-ivory/60 leading-relaxed">
+            Flat-lay or mannequin garment transformed into natural on-body movement with consistent editorial lighting.
+          </p>
+        </div>
+
+        <!-- Video 2: Catalog-to-Ad -->
+        <div class="bg-surface rounded-2xl p-4 gold-border gold-border-hover transition">
+          <div class="relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-black mb-4">
+            <video class="w-full h-full object-cover" autoplay muted loop playsinline preload="metadata">
+              <source src="videos/catalog-to-ad.mp4" type="video/mp4" />
+            </video>
+            <span class="absolute top-3 left-3 px-3 py-1 text-[10px] uppercase tracking-widest bg-obsidian/80 text-gold border border-gold/40 rounded-full backdrop-blur-sm">
+              02 · Catalog-to-Ad
+            </span>
+          </div>
+          <h3 class="font-serif text-2xl text-ivory mb-1">Paid Social Creative</h3>
+          <p class="text-xs text-ivory/60 leading-relaxed">
+            Static PDP image converted into a scroll-stopping 8-second Meta/Reels ad built to beat creative fatigue.
+          </p>
+        </div>
+
+        <!-- Video 3: Luxury Product -->
+        <div class="bg-surface rounded-2xl p-4 gold-border gold-border-hover transition">
+          <div class="relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-black mb-4">
+            <video class="w-full h-full object-cover" autoplay muted loop playsinline preload="metadata">
+              <source src="videos/luxury-product.mp4" type="video/mp4" />
+            </video>
+            <span class="absolute top-3 left-3 px-3 py-1 text-[10px] uppercase tracking-widest bg-obsidian/80 text-gold border border-gold/40 rounded-full backdrop-blur-sm">
+              03 · Beauty &amp; Product
+            </span>
+          </div>
+          <h3 class="font-serif text-2xl text-ivory mb-1">Luxury Product Showcase</h3>
+          <p class="text-xs text-ivory/60 leading-relaxed">
+            High-end studio motion for skincare, serums, and accessories—zero physical set or studio overhead.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="process" class="py-20 px-6 border-t border-white/5 bg-surface/40">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold mb-2">Fast Turnaround</p>
+        <h2 class="font-serif text-4xl md:text-5xl text-ivory">Three Steps. 48 Hours.</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-7 rounded-2xl bg-surface border border-white/5">
+          <span class="font-serif text-3xl text-gold">01</span>
+          <h3 class="font-serif text-2xl text-ivory mt-3 mb-2">Send Catalog Photos</h3>
+          <p class="text-sm text-ivory/65 leading-relaxed">Share your existing Shopify PDP photos or collection links via our 2-minute intake form.</p>
+        </div>
+        <div class="p-7 rounded-2xl bg-surface border border-white/5">
+          <span class="font-serif text-3xl text-gold">02</span>
+          <h3 class="font-serif text-2xl text-ivory mt-3 mb-2">We Produce &amp; Polish</h3>
+          <p class="text-sm text-ivory/65 leading-relaxed">We generate locked-frame 9:16 video ads and virtual try-on clips matched to your brand aesthetic.</p>
+        </div>
+        <div class="p-7 rounded-2xl bg-surface border border-white/5">
+          <span class="font-serif text-3xl text-gold">03</span>
+          <h3 class="font-serif text-2xl text-ivory mt-3 mb-2">Launch &amp; Scale</h3>
+          <p class="text-sm text-ivory/65 leading-relaxed">Receive clean, ad-ready MP4 files in 48 hours to plug straight into Meta Ads, TikTok, or PDPs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section with USD / EUR Toggle -->
+  <section id="pricing" class="py-24 px-6 border-t border-white/5">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold mb-2">Transparent Packages</p>
+        <h2 class="font-serif text-4xl md:text-5xl text-ivory mb-6">Simple Studio Pricing</h2>
+        
+        <!-- Currency Switcher -->
+        <div class="inline-flex items-center p-1 rounded-full bg-surface border border-white/10">
+          <button id="btn-usd" onclick="setCurrency('USD')"
+                  class="px-5 py-1.5 text-xs font-semibold rounded-full bg-gold text-obsidian transition">
+            USD ($)
+          </button>
+          <button id="btn-eur" onclick="setCurrency('EUR')"
+                  class="px-5 py-1.5 text-xs font-semibold rounded-full text-ivory/70 hover:text-ivory transition">
+            EUR (€)
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Tier 1: Pilot Sprint -->
+        <div class="p-8 rounded-2xl bg-surface border border-white/10 flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-gold mb-2">One-Time Test</p>
+            <h3 class="font-serif text-3xl text-ivory mb-2">Pilot Sprint</h3>
+            <div class="text-4xl font-semibold text-ivory mb-6">
+              <span data-usd="$390" data-eur="€360" class="price-value">$390</span>
+              <span class="text-xs font-normal text-ivory/50"> / one-time</span>
+            </div>
+            <ul class="space-y-3 text-sm text-ivory/75 mb-8">
+              <li>• 4 studio-grade 9:16 video ads</li>
+              <li>• Virtual try-on or catalog-to-ad</li>
+              <li>• 48-hour delivery</li>
+              <li>• 1 round of revisions</li>
+            </ul>
+          </div>
+          <a href="https://buy.stripe.com/YOUR_STRIPE_PILOT_LINK" target="_blank" rel="noopener"
+             class="block text-center py-3.5 text-xs uppercase tracking-widest font-semibold border border-gold text-gold rounded-full hover:bg-gold hover:text-obsidian transition">
+            Start Pilot Sprint
+          </a>
+        </div>
+
+        <!-- Tier 2: Growth Retainer (Featured) -->
+        <div class="p-8 rounded-2xl bg-surface gold-border flex flex-col justify-between relative">
+          <span class="absolute -top-3 right-6 px-3 py-1 text-[10px] uppercase tracking-widest font-semibold bg-gold text-obsidian rounded-full">
+            Most Popular
+          </span>
+          <div>
+            <p class="text-xs uppercase tracking-widest text-gold mb-2">Monthly Creative Engine</p>
+            <h3 class="font-serif text-3xl text-ivory mb-2">Growth Retainer</h3>
+            <div class="text-4xl font-semibold text-ivory mb-6">
+              <span data-usd="$1,200" data-eur="€1,100" class="price-value">$1,200</span>
+              <span class="text-xs font-normal text-ivory/50"> / month</span>
+            </div>
+            <ul class="space-y-3 text-sm text-ivory/75 mb-8">
+              <li>• 16 vertical 9:16 video creatives / mo</li>
+              <li>• Consistent brand model identity</li>
+              <li>• Weekly creative refresh for Meta Ads</li>
+              <li>• Priority 48-hour turnaround</li>
+            </ul>
+          </div>
+          <a href="https://cal.com/YOUR_CAL_LINK" target="_blank" rel="noopener"
+             class="block text-center py-3.5 text-xs uppercase tracking-widest font-semibold bg-gold text-obsidian rounded-full hover:bg-gold/90 transition">
+            Book Growth Call
+          </a>
+        </div>
+
+        <!-- Tier 3: Scale Studio -->
+        <div class="p-8 rounded-2xl bg-surface border border-white/10 flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-gold mb-2">High-Volume DTC</p>
+            <h3 class="font-serif text-3xl text-ivory mb-2">Scale Studio</h3>
+            <div class="text-4xl font-semibold text-ivory mb-6">
+              <span data-usd="$2,400" data-eur="€2,200" class="price-value">$2,400</span>
+              <span class="text-xs font-normal text-ivory/50"> / month</span>
+            </div>
+            <ul class="space-y-3 text-sm text-ivory/75 mb-8">
+              <li>• 35+ vertical 9:16 video creatives / mo</li>
+              <li>• Full seasonal drop coverage</li>
+              <li>• Multiple angles &amp; hook variations</li>
+              <li>• Dedicated Slack / WhatsApp channel</li>
+            </ul>
+          </div>
+          <a href="https://cal.com/YOUR_CAL_LINK" target="_blank" rel="noopener"
+             class="block text-center py-3.5 text-xs uppercase tracking-widest font-semibold border border-white/20 text-ivory rounded-full hover:border-gold hover:text-gold transition">
+            Apply for Scale
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 border-t border-white/5 text-center text-xs text-ivory/50">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <p>© 2027 Drape9 Studio (@d9). All rights reserved.</p>
+      <div class="flex items-center gap-6">
+        <a href="mailto:hello@drape9.studio" class="hover:text-gold transition">hello@drape9.studio</a>
+        <a href="https://cal.com/YOUR_CAL_LINK" target="_blank" rel="noopener" class="hover:text-gold transition">Book a Call</a>
+        <a href="https://tally.so/r/YOUR_TALLY_LINK" target="_blank" rel="noopener" class="hover:text-gold transition">Free Sample</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Currency Toggle Script -->
+  <script>
+    function setCurrency(curr) {
+      const prices = document.querySelectorAll('.price-value');
+      const btnUsd = document.getElementById('btn-usd');
+      const btnEur = document.getElementById('btn-eur');
+
+      prices.forEach(el => {
+        el.textContent = curr === 'USD' ? el.dataset.usd : el.dataset.eur;
+      });
+
+      if (curr === 'USD') {
+        btnUsd.className = 'px-5 py-1.5 text-xs font-semibold rounded-full bg-gold text-obsidian transition';
+        btnEur.className = 'px-5 py-1.5 text-xs font-semibold rounded-full text-ivory/70 hover:text-ivory transition';
+      } else {
+        btnEur.className = 'px-5 py-1.5 text-xs font-semibold rounded-full bg-gold text-obsidian transition';
+        btnUsd.className = 'px-5 py-1.5 text-xs font-semibold rounded-full text-ivory/70 hover:text-ivory transition';
+      }
+    }
+  </script>
+</body>
+</html>
